@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "alternatives": [
+        {
+          "transcript": "maître corbeau sur un arbre perché tenait en son bec un fromage maître Renard par l'odeur alléché lui tint à peu près ce langage et bonjour monsieur du corbeau",
+          "confidence": 0.90392095
+        }
+      ],
+      "resultEndTime": "12.720s",
+      "languageCode": "fr-fr"
+    }
+  ],
+  "totalBilledTime": "13s",
+  "requestId": "5053143653169464148"
+}
